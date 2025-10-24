@@ -3,3 +3,5 @@
 # dependencies
 /bootstrap
 /fontawasome
+config.bat
+node_modules
